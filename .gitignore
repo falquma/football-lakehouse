@@ -1,0 +1,12 @@
+.env
+*.pem
+.venv/
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
+target/
+dbt_packages/
+logs/
+.DS_Store
