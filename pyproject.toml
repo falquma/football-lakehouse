@@ -1,14 +1,15 @@
 [project]
 name = "football-lakehouse"
 version = "0.1.0"
-description = "Add your description here"
+description = "A football data lakehouse built with PySpark, dbt, Airflow, and Databricks"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
 
-[project.scripts]
-football-lakehouse = "football_lakehouse:main"
+[tool.uv.workspace]
+members = [
+    "spark_jobs",
+]
 
-[build-system]
-requires = ["uv_build>=0.12.1,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
